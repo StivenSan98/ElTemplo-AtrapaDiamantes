@@ -108,7 +108,7 @@ All design decisions, programming, testing, build generation and final presentat
 - **Source Code (.zip) / Project:** https://drive.google.com/file/d/18I8Y1aFetS0qB1et60T_5vxVjte_bSFr/view?usp=sharing
 - **APK:** [https://drive.google.com/file/d/17vtZp2Xf51QAYQL4IVMIeZKFKhHNUQUC/view?usp=sharing]
 - **Evidence Video:** [Add YouTube / Google Drive link here]
-- **Showcase (itch.io):**[ [https://stivensan98.itch.io/el-templo-atrapa-diamantes]]
+- **Showcase (itch.io):**[https://stivensan98.itch.io/el-templo-atrapa-diamantes]
 
 ## License
 
