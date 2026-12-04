@@ -106,7 +106,7 @@ All design decisions, programming, testing, build generation and final presentat
 ## Links
 
 - **Source Code (.zip) / Project:** https://drive.google.com/file/d/18I8Y1aFetS0qB1et60T_5vxVjte_bSFr/view?usp=sharing
-- **APK:** [Add Google Drive link here - ElTemplo_v3.apk]
+- **APK:** [https://drive.google.com/file/d/17vtZp2Xf51QAYQL4IVMIeZKFKhHNUQUC/view?usp=sharing]
 - **Evidence Video:** [Add YouTube / Google Drive link here]
 - **Showcase (itch.io):**[ [https://stivensan98.itch.io/el-templo-atrapa-diamantes]]
 
